@@ -28,7 +28,7 @@ st.set_page_config(
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-CSS_PATH = BASE_DIR / "CSS" / "health_status.css"
+CSS_PATH = BASE_DIR / "CSS" / "health_Status.css"
 IMAGE_PATH = BASE_DIR / "Images" / "health_analysis.png"
 
 
