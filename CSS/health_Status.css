@@ -1,0 +1,463 @@
+/* FULL-SCREEN BACKGROUND */
+
+[data-testid="stAppViewContainer"] {
+    background-image:
+        linear-gradient(
+            rgba(2, 18, 35, 0.35),
+            rgba(2, 18, 35, 0.48)
+        ),
+        url("HEALTH_BACKGROUND");
+
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+
+/* STREAMLIT DEFAULT ELEMENTS */
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stSidebar"] {
+    display: none;
+}
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+
+/* MAIN PAGE */
+
+.block-container {
+    max-width: 1420px;
+    padding-top: 1.4rem;
+    padding-bottom: 2rem;
+}
+
+
+/* PAGE HEADING */
+
+.health-title {
+    color: white;
+    font-size: 42px;
+    font-weight: 850;
+    margin-bottom: 3px;
+
+    text-shadow:
+        0 3px 12px rgba(0, 0, 0, 0.60);
+}
+
+.health-title::first-line {
+    color: white;
+}
+
+.health-subtitle {
+    color: #bbf7d0;
+    font-size: 17px;
+    font-weight: 550;
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.60);
+}
+
+
+/* SHARED GLASS CARD */
+
+.st-key-athlete_overview,
+.st-key-performance_chart,
+.st-key-analysis_form {
+    background: rgba(3, 23, 43, 0.84);
+
+    backdrop-filter: blur(17px);
+    -webkit-backdrop-filter: blur(17px);
+
+    border: 1px solid rgba(56, 189, 248, 0.32) !important;
+    border-radius: 20px !important;
+
+    box-shadow:
+        0 16px 42px rgba(0, 0, 0, 0.32);
+}
+
+
+/* ATHLETE OVERVIEW */
+
+.st-key-athlete_overview {
+    padding: 22px;
+    margin-bottom: 18px;
+
+    border-left:
+        5px solid #0ea5e9 !important;
+}
+
+.overview-heading {
+    color: #e0f2fe;
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.athlete-name {
+    color: white;
+    font-size: 27px;
+    font-weight: 850;
+    margin-bottom: 17px;
+}
+
+.overview-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #cbd5e1;
+
+    padding: 10px 1px;
+
+    border-bottom:
+        1px solid rgba(148, 163, 184, 0.18);
+
+    font-size: 14px;
+}
+
+.overview-row:last-child {
+    border-bottom: none;
+}
+
+.overview-row strong {
+    color: white;
+    font-weight: 750;
+}
+
+
+/* PERFORMANCE RADAR CARD */
+
+.st-key-performance_chart {
+    padding: 20px;
+
+    border-left:
+        5px solid #22c55e !important;
+}
+
+.chart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 4px;
+}
+
+.chart-heading {
+    color: white;
+    font-size: 21px;
+    font-weight: 850;
+}
+
+.chart-status {
+    color: #4ade80;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+
+/* Matplotlib chart background */
+
+.st-key-performance_chart
+[data-testid="stImage"] {
+    background: transparent;
+}
+
+.st-key-performance_chart img {
+    background: transparent !important;
+}
+
+
+/* Metrics beneath chart */
+
+.st-key-performance_chart
+[data-testid="stMetric"] {
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.10);
+
+    border-radius: 12px;
+
+    padding: 10px;
+}
+
+.st-key-performance_chart
+[data-testid="stMetricLabel"] {
+    color: #cbd5e1;
+}
+
+.st-key-performance_chart
+[data-testid="stMetricValue"] {
+    color: white;
+}
+
+
+/* ANALYSIS FORM */
+
+.st-key-analysis_form {
+    padding: 25px;
+
+    border-left:
+        5px solid #06b6d4 !important;
+}
+
+.form-heading {
+    color: white;
+    font-size: 29px;
+    font-weight: 850;
+    margin-bottom: 3px;
+}
+
+.form-text {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+
+/* Form section headings */
+
+.form-section-title {
+    padding-top: 16px;
+    padding-bottom: 10px;
+
+    margin-top: 10px;
+    margin-bottom: 12px;
+
+    border-top:
+        1px solid rgba(148, 163, 184, 0.24);
+
+    font-size: 19px;
+    font-weight: 850;
+}
+
+.vital-title {
+    color: #4ade80;
+}
+
+.recovery-title {
+    color: #38bdf8;
+}
+
+.training-title {
+    color: #4ade80;
+}
+
+
+/* INPUT LABELS */
+
+div[data-testid="stNumberInput"] label p,
+div[data-testid="stSlider"] label p {
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+
+/* Number input */
+
+div[data-testid="stNumberInput"] input {
+    background:
+        rgba(8, 31, 52, 0.92);
+
+    color: white;
+
+    border:
+        1px solid rgba(56, 189, 248, 0.25);
+
+    border-radius: 9px;
+}
+
+
+/* Number input buttons */
+
+div[data-testid="stNumberInput"] button {
+    background:
+        rgba(255, 255, 255, 0.05);
+
+    color: white;
+}
+
+
+/* Slider text */
+
+div[data-testid="stSlider"] {
+    color: white;
+}
+
+
+/* ANALYSE BUTTON */
+
+.st-key-analyse_performance_button button {
+    width: 100%;
+    min-height: 54px;
+
+    margin-top: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #16a34a,
+            #0284c7
+        );
+
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 850;
+
+    box-shadow:
+        0 9px 22px rgba(14, 165, 233, 0.28);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.st-key-analyse_performance_button button:hover {
+    color: white;
+    border: none;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 13px 28px rgba(34, 197, 94, 0.32);
+}
+
+.st-key-see_reports button {
+    width: 100%;
+    min-height: 44px;
+
+    margin-top: 4px;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    color: #e0f2fe;
+
+    border: 1px solid rgba(56, 189, 248, 0.45);
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* SEE ALL REPORTS BUTTON */
+
+.st-key-see_reports button {
+
+    width: 100%;
+    min-height: 50px;
+
+    background: rgba(255,255,255,0.10);
+
+    color: #ffffff;
+
+    border: 2px solid #22c55e;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    transition: all .25s ease;
+}
+
+.st-key-see_reports button:hover {
+
+    background: linear-gradient(
+        135deg,
+        #0284c7,
+        #16a34a
+    );
+
+    color: white;
+
+    border-color: transparent;
+
+    transform: translateY(-2px);
+}
+/* BACK BUTTON */
+
+.st-key-back_to_profile button {
+    background:
+        rgba(3, 23, 43, 0.85);
+
+    color: white;
+
+    border:
+        1px solid rgba(56, 189, 248, 0.30);
+
+    border-radius: 10px;
+}
+
+.st-key-back_to_profile button:hover {
+    color: white;
+
+    border:
+        1px solid #38bdf8;
+}
+
+
+/* ALERTS AND CAPTION */
+
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+div[data-testid="stCaptionContainer"] {
+    color: #dbeafe;
+}
+
+
+/* MOBILE RESPONSIVE DESI */
+
+@media screen and (max-width: 850px) {
+
+    [data-testid="stAppViewContainer"] {
+        background-position: 30% center;
+    }
+
+    .block-container {
+        padding: 1rem;
+    }
+
+    .health-title {
+        font-size: 30px;
+    }
+
+    .health-subtitle {
+        font-size: 14px;
+    }
+
+    .st-key-athlete_overview,
+    .st-key-performance_chart,
+    .st-key-analysis_form {
+        padding: 17px;
+    }
+
+    .athlete-name {
+        font-size: 23px;
+    }
+
+    .form-heading {
+        font-size: 24px;
+    }
+}

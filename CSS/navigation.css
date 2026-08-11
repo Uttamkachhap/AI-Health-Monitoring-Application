@@ -1,0 +1,106 @@
+/* HAMBURGER MENU */
+
+.st-key-hamburger_menu button {
+
+    width: 48px;
+    height: 48px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0284c7,
+            #16a34a
+        );
+
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 24px;
+    font-weight: 800;
+
+    box-shadow:
+        0 7px 18px rgba(3,105,161,0.25);
+}
+
+.st-key-hamburger_menu button:hover {
+
+    color: white;
+
+    border: none;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 23px rgba(3,105,161,0.35);
+}
+
+
+/* Menu buttons */
+
+.st-key-menu_profile button,
+.st-key-menu_health button,
+.st-key-menu_reports button {
+
+    width: 100%;
+
+    background:
+        rgba(240,249,255,0.90);
+
+    color: #075985;
+
+    border:
+        1px solid rgba(2,132,199,0.18);
+
+    border-radius: 9px;
+
+    font-weight: 700;
+}
+
+
+.st-key-menu_profile button:hover,
+.st-key-menu_health button:hover,
+.st-key-menu_reports button:hover {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0284c7,
+            #16a34a
+        );
+
+    color: white;
+
+    border: none;
+}
+
+
+/* Logout */
+
+.st-key-menu_logout button {
+
+    width: 100%;
+
+    background:
+        rgba(220,38,38,0.08);
+
+    color: #b91c1c;
+
+    border:
+        1px solid rgba(220,38,38,0.20);
+
+    border-radius: 9px;
+
+    font-weight: 700;
+}
+
+
+.st-key-menu_logout button:hover {
+
+    background: #dc2626;
+
+    color: white;
+
+    border-color: #dc2626;
+}

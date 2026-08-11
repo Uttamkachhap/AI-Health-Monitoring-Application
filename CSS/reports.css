@@ -1,0 +1,669 @@
+/* =================================================
+   PAGE BACKGROUND
+   ================================================= */
+
+[data-testid="stAppViewContainer"] {
+
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            rgba(14, 165, 233, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 85% 10%,
+            rgba(34, 197, 94, 0.12),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #f0f9ff 0%,
+            #f8fffb 45%,
+            #ecfdf5 100%
+        );
+
+    min-height: 100vh;
+}
+
+
+/* Transparent header */
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+
+/* Hide sidebar */
+
+[data-testid="stSidebar"] {
+    display: none;
+}
+
+
+/* Hide menu + footer */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+
+/* =================================================
+   PAGE WIDTH
+   ================================================= */
+
+.block-container {
+
+    max-width: 1350px;
+
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+
+/* =================================================
+   PAGE TITLE
+   ================================================= */
+
+.reports-title {
+
+    color: #075985;
+
+    font-size: 42px;
+    font-weight: 850;
+
+    margin-bottom: 5px;
+}
+
+
+.reports-subtitle {
+
+    color: #166534;
+
+    font-size: 17px;
+    font-weight: 550;
+
+    margin-bottom: 27px;
+}
+
+
+/* =================================================
+   SECTION TITLES
+   ================================================= */
+
+.section-title {
+
+    color: #075985;
+
+    font-size: 27px;
+    font-weight: 850;
+
+    margin-top: 28px;
+    margin-bottom: 14px;
+}
+
+
+/* =================================================
+   SUMMARY CARDS
+   ================================================= */
+
+.st-key-summary_total,
+.st-key-summary_recovery,
+.st-key-summary_readiness,
+.st-key-summary_performance {
+
+    background:
+        rgba(255, 255, 255, 0.78);
+
+    backdrop-filter: blur(12px);
+
+    border:
+        1px solid rgba(
+            14,
+            165,
+            233,
+            0.18
+        ) !important;
+
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 8px 24px
+        rgba(3, 105, 161, 0.10);
+
+    padding: 18px;
+
+    text-align: center;
+
+    min-height: 160px;
+}
+
+
+.summary-icon {
+
+    font-size: 30px;
+
+    margin-bottom: 5px;
+}
+
+
+.summary-number {
+
+    color: #075985;
+
+    font-size: 31px;
+    font-weight: 850;
+}
+
+
+.summary-label {
+
+    color: #475569;
+
+    font-size: 14px;
+    font-weight: 650;
+
+    margin-top: 4px;
+}
+
+
+/* =================================================
+   LATEST REPORT
+   ================================================= */
+
+.st-key-latest_report_card {
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.84
+        );
+
+    backdrop-filter: blur(14px);
+
+    border:
+        1px solid
+        rgba(34, 197, 94, 0.28)
+        !important;
+
+    border-left:
+        6px solid
+        #22c55e
+        !important;
+
+    border-radius:
+        20px
+        !important;
+
+    padding: 24px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(3, 105, 161, 0.13);
+}
+
+
+.report-header {
+
+    display: flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    margin-bottom: 14px;
+}
+
+
+.report-title {
+
+    color: #075985;
+
+    font-size: 23px;
+    font-weight: 850;
+}
+
+
+.report-date {
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    margin-top: 4px;
+}
+
+
+.latest-badge {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0284c7,
+            #22c55e
+        );
+
+    color: white;
+
+    font-size: 11px;
+    font-weight: 850;
+
+    padding:
+        7px 12px;
+
+    border-radius:
+        50px;
+
+    letter-spacing:
+        1px;
+}
+
+
+/* =================================================
+   OLD REPORT CARDS
+   ================================================= */
+
+div[class*="st-key-report_card_"] {
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.76
+        );
+
+    backdrop-filter:
+        blur(11px);
+
+    border:
+        1px solid
+        rgba(2, 132, 199, 0.17)
+        !important;
+
+    border-radius:
+        16px
+        !important;
+
+    padding:
+        18px 20px;
+
+    margin-bottom:
+        13px;
+
+    box-shadow:
+        0 7px 20px
+        rgba(3, 105, 161, 0.08);
+}
+
+
+.old-report-title {
+
+    color: #075985;
+
+    font-size: 18px;
+
+    font-weight: 800;
+}
+
+
+.report-status {
+
+    text-align: center;
+
+    color: #166534;
+
+    background:
+        rgba(34, 197, 94, 0.12);
+
+    border:
+        1px solid
+        rgba(34, 197, 94, 0.25);
+
+    padding:
+        7px 9px;
+
+    border-radius:
+        50px;
+
+    font-size: 12px;
+
+    font-weight: 750;
+}
+
+
+/* =================================================
+   METRICS
+   ================================================= */
+
+[data-testid="stMetric"] {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(240,249,255,.88),
+            rgba(240,253,244,.85)
+        );
+
+    border:
+        1px solid
+        rgba(14,165,233,.12);
+
+    border-radius:
+        12px;
+
+    padding:
+        12px;
+}
+
+
+[data-testid="stMetricLabel"] {
+
+    color: #475569;
+}
+
+
+[data-testid="stMetricValue"] {
+
+    color: #075985;
+}
+
+
+/* =================================================
+   EXPANDERS
+   ================================================= */
+
+[data-testid="stExpander"] {
+
+    background:
+        rgba(
+            248,
+            250,
+            252,
+            0.75
+        );
+
+    border-radius:
+        12px;
+
+    border:
+        1px solid
+        rgba(
+            14,
+            165,
+            233,
+            0.15
+        );
+}
+
+
+/* =================================================
+   BUTTONS
+   ================================================= */
+
+div.stButton > button {
+
+    width: 100%;
+
+    min-height:
+        46px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0284c7,
+            #16a34a
+        );
+
+    color:
+        white;
+
+    border:
+        none;
+
+    border-radius:
+        11px;
+
+    font-weight:
+        750;
+
+    transition:
+        all .25s ease;
+}
+
+
+div.stButton > button:hover {
+
+    background:
+        linear-gradient(
+            135deg,
+            #0369a1,
+            #15803d
+        );
+
+    color:
+        white;
+
+    border:
+        none;
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 8px 18px
+        rgba(3,105,161,.22);
+}
+
+
+/* =================================================
+   EMPTY REPORT PAGE
+   ================================================= */
+
+.empty-report-card {
+
+    max-width:
+        600px;
+
+    margin:
+        80px auto 25px;
+
+    text-align:
+        center;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.84
+        );
+
+    border:
+        1px solid
+        rgba(
+            14,
+            165,
+            233,
+            0.18
+        );
+
+    border-radius:
+        22px;
+
+    padding:
+        45px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(3,105,161,.12);
+}
+
+
+.empty-icon {
+
+    font-size:
+        55px;
+}
+
+
+.empty-title {
+
+    color:
+        #075985;
+
+    font-size:
+        27px;
+
+    font-weight:
+        850;
+
+    margin-top:
+        12px;
+}
+
+
+.empty-text {
+
+    color:
+        #64748b;
+
+    font-size:
+        15px;
+
+    margin-top:
+        7px;
+}
+
+
+/* =================================================
+   MOBILE
+   ================================================= */
+
+@media screen and
+(max-width: 800px) {
+
+    .block-container {
+
+        padding:
+            1rem;
+    }
+
+    .reports-title {
+
+        font-size:
+            31px;
+    }
+
+    .reports-subtitle {
+
+        font-size:
+            14px;
+    }
+
+    .section-title {
+
+        font-size:
+            22px;
+    }
+}
+
+/* =================================================
+   AI PERFORMANCE TREND
+   ================================================= */
+
+.st-key-performance_trend_card {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.90),
+            rgba(236, 253, 245, 0.88)
+        );
+
+    border:
+        1px solid rgba(34, 197, 94, 0.28)
+        !important;
+
+    border-left:
+        6px solid #22c55e
+        !important;
+
+    border-radius:
+        18px
+        !important;
+
+    padding:
+        22px;
+
+    margin-bottom:
+        22px;
+
+    box-shadow:
+        0 10px 28px
+        rgba(3, 105, 161, 0.11);
+}
+
+
+/* AI explanation text */
+
+.trend-message {
+
+    color:
+        #166534;
+
+    font-size:
+        15px;
+
+    font-weight:
+        650;
+
+    padding:
+        11px 14px;
+
+    margin-bottom:
+        15px;
+
+    background:
+        rgba(34, 197, 94, 0.08);
+
+    border:
+        1px solid
+        rgba(34, 197, 94, 0.18);
+
+    border-radius:
+        10px;
+}
+
+/* =================================================
+   FULL REPORT TEXT FIX
+   ================================================= */
+
+/* Normal text inside expanders */
+[data-testid="stExpander"] p {
+    color: #334155 !important;
+}
+
+/* Markdown headings inside expanders */
+[data-testid="stExpander"] h1,
+[data-testid="stExpander"] h2,
+[data-testid="stExpander"] h3 {
+    color: #075985 !important;
+}
+
+/* Streamlit write text */
+[data-testid="stExpander"] [data-testid="stMarkdownContainer"] {
+    color: #334155 !important;
+}
+
+/* Strong / bold text */
+[data-testid="stExpander"] strong {
+    color: #075985 !important;
+}

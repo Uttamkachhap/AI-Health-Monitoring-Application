@@ -1,0 +1,6 @@
+streamlit
+pymongo
+matplotlib
+pandas
+scikit-learn
+joblib

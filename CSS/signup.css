@@ -1,0 +1,503 @@
+/* =================================================
+   COMPLETE PAGE BACKGROUND
+   ================================================= */
+
+[data-testid="stAppViewContainer"] {
+    background-image:
+        linear-gradient(
+            rgba(0, 24, 28, 0.12),
+            rgba(0, 24, 28, 0.28)
+        ),
+        url("SIGNUP_BACKGROUND");
+
+    /*
+       This stretches the image to exactly match
+       the full browser width and height.
+    */
+    background-size: 100% 100%;
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+
+/* Transparent top header */
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+
+/* Hide the default sidebar */
+
+[data-testid="stSidebar"] {
+    display: none;
+}
+
+
+/* Hide Streamlit menu and footer */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+
+/* =================================================
+   MAIN PAGE AREA
+   ================================================= */
+
+.block-container {
+    max-width: 1450px;
+
+    padding-top: 1.2rem;
+    padding-bottom: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+
+/* Empty space over the runner */
+
+.background-space {
+    min-height: 850px;
+}
+
+
+/* =================================================
+   SIGNUP GLASS CARD
+   ================================================= */
+
+.st-key-signup_card {
+    background:
+        linear-gradient(
+            145deg,
+            rgba(2, 35, 37, 0.84),
+            rgba(1, 26, 28, 0.78)
+        );
+
+    backdrop-filter: blur(17px);
+    -webkit-backdrop-filter: blur(17px);
+
+    border:
+        1px solid rgba(187, 247, 208, 0.42);
+
+    border-radius: 25px;
+
+    padding: 28px 32px;
+
+    box-shadow:
+        0 20px 55px rgba(0, 0, 0, 0.40);
+
+    margin-top: 12px;
+    margin-bottom: 25px;
+}
+
+
+/* =================================================
+   FORM HEADING
+   ================================================= */
+
+.signup-heading {
+    text-align: center;
+
+    color: white;
+
+    font-size: 39px;
+    font-weight: 850;
+    line-height: 1.15;
+
+    margin-bottom: 13px;
+
+    text-shadow:
+        0 3px 12px rgba(0, 0, 0, 0.40);
+}
+
+
+.signup-heading span {
+    display: block;
+    color: #86ef4e;
+}
+
+
+/* Subtitle */
+
+.signup-subtitle {
+    color: #e2e8f0;
+
+    text-align: center;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    margin-bottom: 22px;
+}
+
+
+/* Heartbeat divider */
+
+.heartbeat-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+
+.heartbeat-divider span {
+    width: 95px;
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #86ef4e
+        );
+}
+
+
+.heartbeat-divider span:last-child {
+    background:
+        linear-gradient(
+            90deg,
+            #86ef4e,
+            transparent
+        );
+}
+
+
+.heartbeat-divider strong {
+    color: #86ef4e;
+    font-size: 31px;
+    line-height: 1;
+}
+
+
+/* =================================================
+   FORM LABELS
+   ================================================= */
+
+.st-key-signup_card label p {
+    color: #f8fafc !important;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =================================================
+   TEXT INPUTS AND TEXT AREA
+   ================================================= */
+
+.st-key-signup_card
+div[data-testid="stTextInput"] input,
+
+.st-key-signup_card
+div[data-testid="stTextArea"] textarea,
+
+.st-key-signup_card
+div[data-testid="stNumberInput"] input {
+
+    background:
+        rgba(1, 30, 31, 0.78);
+
+    color: white;
+
+    border:
+        1px solid rgba(187, 247, 208, 0.40);
+
+    border-radius: 11px;
+
+    min-height: 46px;
+}
+
+
+/* Placeholder text */
+
+.st-key-signup_card input::placeholder,
+.st-key-signup_card textarea::placeholder {
+    color: rgba(226, 232, 240, 0.65);
+}
+
+
+/* Input focus */
+
+.st-key-signup_card input:focus,
+.st-key-signup_card textarea:focus {
+    border-color: #86ef4e !important;
+
+    box-shadow:
+        0 0 0 1px #86ef4e,
+        0 0 16px rgba(134, 239, 78, 0.22);
+}
+
+
+/* =================================================
+   SELECT BOXES
+   ================================================= */
+
+.st-key-signup_card
+div[data-baseweb="select"] > div {
+
+    background:
+        rgba(1, 30, 31, 0.78);
+
+    color: white;
+
+    border:
+        1px solid rgba(187, 247, 208, 0.40);
+
+    border-radius: 11px;
+
+    min-height: 46px;
+}
+
+
+/* Select text */
+
+.st-key-signup_card
+div[data-baseweb="select"] span {
+    color: white;
+}
+
+
+/* =================================================
+   NUMBER INPUT BUTTONS
+   ================================================= */
+
+.st-key-signup_card
+div[data-testid="stNumberInput"] button {
+
+    background:
+        rgba(255, 255, 255, 0.06);
+
+    color: white;
+}
+
+
+/* =================================================
+   CHECKBOX
+   ================================================= */
+
+.st-key-signup_card
+div[data-testid="stCheckbox"] label p {
+
+    color: #dbeafe !important;
+    font-size: 13px;
+}
+
+
+/* =================================================
+   CREATE ACCOUNT BUTTON
+   ================================================= */
+
+.st-key-signup_form
+button[kind="primaryFormSubmit"],
+.st-key-signup_form
+button[kind="secondaryFormSubmit"] {
+
+    width: 100%;
+    min-height: 53px;
+
+    margin-top: 10px;
+
+    background:
+        linear-gradient(
+            110deg,
+            #0284c7,
+            #06b6d4,
+            #22c55e
+        );
+
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    box-shadow:
+        0 9px 23px rgba(6, 182, 212, 0.30);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.st-key-signup_form
+button[kind="primaryFormSubmit"]:hover,
+.st-key-signup_form
+button[kind="secondaryFormSubmit"]:hover {
+
+    color: white;
+    border: none;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 13px 29px rgba(34, 197, 94, 0.37);
+}
+
+
+/* =================================================
+   OR DIVIDER
+   ================================================= */
+
+.account-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 14px;
+
+    margin-top: 20px;
+}
+
+
+.account-divider span {
+    width: 120px;
+    height: 1px;
+
+    background:
+        rgba(255, 255, 255, 0.25);
+}
+
+
+.account-divider p {
+    color: #cbd5e1;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin: 0;
+}
+
+
+/* Already registered message */
+
+.signin-message {
+    color: #e2e8f0;
+
+    text-align: center;
+
+    font-size: 14px;
+
+    margin-top: 11px;
+    margin-bottom: 8px;
+}
+
+
+/* =================================================
+   SIGN-IN BUTTON
+   ================================================= */
+
+.st-key-signup_signin_button button {
+    width: 100%;
+    min-height: 43px;
+
+    background:
+        rgba(134, 239, 78, 0.08);
+
+    color: #86ef4e;
+
+    border:
+        1px solid rgba(134, 239, 78, 0.45);
+
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+
+.st-key-signup_signin_button button:hover {
+    background:
+        rgba(134, 239, 78, 0.20);
+
+    color: white;
+
+    border-color: #86ef4e;
+}
+
+
+/* =================================================
+   ALERTS
+   ================================================= */
+
+.st-key-signup_card
+div[data-testid="stAlert"] {
+
+    border-radius: 11px;
+}
+
+
+/* =================================================
+   PAGE FOOTER
+   ================================================= */
+
+.signup-footer {
+    color: white;
+
+    text-align: center;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.70);
+
+    margin-top: 6px;
+    margin-bottom: 10px;
+}
+
+
+.signup-footer span {
+    color: #bbf7d0;
+}
+
+
+/* =================================================
+   TABLET AND MOBILE
+   ================================================= */
+
+@media screen and (max-width: 900px) {
+
+    [data-testid="stAppViewContainer"] {
+        /*
+           Keeps the requested 100% × 100% background.
+        */
+        background-size: 100% 100%;
+    }
+
+    .block-container {
+        padding: 1rem;
+    }
+
+    .background-space {
+        min-height: 180px;
+    }
+
+    .st-key-signup_card {
+        padding: 22px 18px;
+        margin-top: 0;
+    }
+
+    .signup-heading {
+        font-size: 31px;
+    }
+
+    .signup-subtitle {
+        font-size: 14px;
+    }
+}

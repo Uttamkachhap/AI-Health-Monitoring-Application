@@ -1,0 +1,496 @@
+/* Full-screen background */
+
+[data-testid="stAppViewContainer"] {
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.10),
+            rgba(255, 255, 255, 0.10)
+        ),
+        url("PROFILE_BACKGROUND");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+
+/* Transparent Streamlit header */
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+
+/* Hide sidebar */
+
+[data-testid="stSidebar"] {
+    display: none;
+}
+
+
+/* Hide menu and footer */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+
+/* Main content */
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1250px;
+}
+
+
+/* Welcome heading */
+
+.welcome-title {
+    color: #075985;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 5px;
+    text-shadow: 1px 1px 3px white;
+}
+
+.welcome-subtitle {
+    color: #166534;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px white;
+}
+
+
+/* Profile card */
+
+.profile-card {
+    background: rgba(255, 255, 255, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    padding: 25px;
+    border-radius: 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.70);
+
+    box-shadow:
+        0 10px 30px rgba(3, 105, 161, 0.20);
+
+    margin-bottom: 20px;
+}
+
+
+/* Profile avatar */
+
+.profile-avatar {
+    width: 95px;
+    height: 95px;
+
+    margin: auto;
+    margin-bottom: 12px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 55px;
+
+    background: linear-gradient(
+        135deg,
+        #0284c7,
+        #22c55e
+    );
+
+    color: white;
+
+    box-shadow:
+        0 8px 20px rgba(3, 105, 161, 0.25);
+}
+
+
+/* Username */
+
+.profile-name {
+    text-align: center;
+    color: #075985;
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+
+/* Profile information rows */
+
+.info-row {
+    background: rgba(240, 249, 255, 0.90);
+
+    padding: 12px 14px;
+    margin-bottom: 10px;
+
+    border-radius: 10px;
+    border-left: 5px solid #22c55e;
+
+    color: #1f2937;
+    font-size: 15px;
+}
+
+
+/* Action card */
+
+/* =========================================
+   MANAGE PROFILE AND HEALTH SERVICES
+   ========================================= */
+
+/* Hidden markers added from profile.py */
+
+.manage-profile-marker,
+.health-services-marker {
+    display: none;
+}
+
+
+/* Manage Profile real Streamlit container */
+
+[data-testid="stVerticalBlockBorderWrapper"]:has(
+    .manage-profile-marker
+) {
+    background: rgba(255, 255, 255, 0.84);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(2, 132, 199, 0.24);
+    border-radius: 18px;
+
+    padding: 20px;
+    margin-bottom: 22px;
+
+    box-shadow:
+        0 10px 28px rgba(3, 105, 161, 0.16);
+}
+
+
+/* Health Services real Streamlit container */
+
+[data-testid="stVerticalBlockBorderWrapper"]:has(
+    .health-services-marker
+) {
+    background: rgba(255, 255, 255, 0.82);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(22, 163, 74, 0.24);
+    border-radius: 18px;
+
+    padding: 20px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 10px 28px rgba(22, 163, 74, 0.14);
+}
+
+
+/* Section headings */
+
+.section-heading {
+    color: #075985;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+
+/* Individual health service cards */
+
+.service-card {
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.96),
+        rgba(240, 249, 255, 0.92)
+    );
+
+    padding: 18px 12px;
+    border-radius: 15px;
+
+    text-align: center;
+    min-height: 165px;
+
+    border: 1px solid rgba(2, 132, 199, 0.18);
+    border-top: 5px solid #16a34a;
+
+    box-shadow:
+        0 7px 18px rgba(3, 105, 161, 0.12);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* Health service card hover */
+
+.service-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 11px 24px rgba(3, 105, 161, 0.20);
+}
+
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+
+.service-title {
+    color: #075985;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+
+.service-text {
+    color: #374151;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+/* Section headings */
+
+.section-heading {
+    color: #075985;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+
+/* Health service cards */
+
+.service-card {
+    background: rgba(255, 255, 255, 0.87);
+
+    padding: 18px;
+    border-radius: 15px;
+
+    text-align: center;
+
+    min-height: 150px;
+
+    border-top: 5px solid #0284c7;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.service-title {
+    color: #075985;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.service-text {
+    color: #374151;
+    font-size: 14px;
+}
+
+
+/* Buttons */
+
+div.stButton > button {
+    width: 100%;
+    min-height: 48px;
+
+    background: linear-gradient(
+        135deg,
+        #0284c7,
+        #16a34a
+    );
+
+    color: white;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    transition: all 0.25s ease;
+
+    box-shadow:
+        0 6px 15px rgba(3, 105, 161, 0.25);
+}
+
+div.stButton > button:hover {
+    background: linear-gradient(
+        135deg,
+        #0369a1,
+        #15803d
+    );
+
+    color: white;
+    border: none;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 9px 20px rgba(3, 105, 161, 0.35);
+}
+
+
+/* Inputs inside edit dialog */
+
+div[data-testid="stTextInput"] input,
+div[data-testid="stTextArea"] textarea,
+div[data-baseweb="select"] > div {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+}
+
+
+/* Mobile design */
+
+@media screen and (max-width: 768px) {
+
+    .block-container {
+        padding: 1rem;
+    }
+
+    .welcome-title {
+        font-size: 30px;
+    }
+
+    .welcome-subtitle {
+        font-size: 15px;
+    }
+
+    [data-testid="stAppViewContainer"] {
+        background-position: center;
+    }
+}
+
+/* =========================================
+   MANAGE PROFILE FINAL FIX
+   ========================================= */
+
+.manage-profile-marker {
+    display: none;
+}
+
+/* Actual Streamlit bordered container */
+
+[data-testid="stVerticalBlockBorderWrapper"]:has(
+    .manage-profile-marker
+) {
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.94),
+        rgba(236, 253, 245, 0.88)
+    ) !important;
+
+    border: 1px solid rgba(2, 132, 199, 0.30) !important;
+    border-left: 6px solid #0284c7 !important;
+
+    border-radius: 20px !important;
+
+    padding: 24px !important;
+    margin-bottom: 24px !important;
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    box-shadow:
+        0 12px 30px rgba(3, 105, 161, 0.18) !important;
+}
+
+/* Remove unnecessary inner spacing */
+
+[data-testid="stVerticalBlockBorderWrapper"]:has(
+    .manage-profile-marker
+)
+[data-testid="stVerticalBlock"] {
+    gap: 0.8rem;
+}
+
+/* Manage Profile heading */
+
+.manage-profile-heading {
+    color: #075985;
+
+    font-size: 27px;
+    font-weight: 800;
+
+    margin-bottom: 5px;
+}
+
+/* Manage Profile description */
+
+.manage-profile-text {
+    color: #475569;
+
+    font-size: 14px;
+    line-height: 1.5;
+
+    margin-bottom: 10px;
+}
+
+/* Buttons only inside Manage Profile */
+
+[data-testid="stVerticalBlockBorderWrapper"]:has(
+    .manage-profile-marker
+)
+div.stButton > button {
+    background: linear-gradient(
+        135deg,
+        #0284c7,
+        #16a34a
+    ) !important;
+
+    color: white !important;
+
+    min-height: 50px;
+    border: none !important;
+    border-radius: 12px !important;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 6px 14px rgba(3, 105, 161, 0.22);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:has(
+    .manage-profile-marker
+)
+div.stButton > button:hover {
+    transform: translateY(-2px);
+
+    background: linear-gradient(
+        135deg,
+        #0369a1,
+        #15803d
+    ) !important;
+
+    box-shadow:
+        0 9px 19px rgba(3, 105, 161, 0.32);
+}
