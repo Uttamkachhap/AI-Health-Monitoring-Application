@@ -239,4 +239,4 @@ if signin:
 # ---------------- SIGN-UP NAVIGATION ----------------
 
 if signup:
-    st.switch_page("pages/signup.py")
+    st.switch_page("pages/SignUp.py")
